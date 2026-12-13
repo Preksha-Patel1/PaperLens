@@ -1,0 +1,9 @@
+{
+  "_type": "prompt",
+  "input_variables": [
+    "paper_input",
+    "style_input",
+    "length_input"
+  ],
+  "template": "Explain and summarize the research paper titled \"{paper_input}\". Use a {style_input} explanation style and make the response {length_input}. Cover the paper's main problem, approach, key findings, and limitations. Do not invent details; note uncertainty where necessary."
+}
